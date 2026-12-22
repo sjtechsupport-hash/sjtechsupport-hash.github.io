@@ -1,10 +1,10 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Data Deletion &amp; Privacy Controls — ProofBill</title>
-  <meta name="description" content="Step-by-step guide to delete local ProofBill data, remove private Google Drive backups, revoke Google OAuth permissions, and cancel subscriptions." />
+  <title>Data Deletion &amp; Privacy Controls — Trudavo</title>
+  <meta name="description" content="Step-by-step guide to delete local Trudavo data, remove private Google Drive backups, revoke Google OAuth permissions, and cancel subscriptions." />
   <style>
     :root {
       --bg: #f8fafc;
@@ -77,6 +77,30 @@
       padding: 20px;
       margin-bottom: 16px;
     }
+    .table-wrap {
+      overflow-x: auto;
+      margin-top: 8px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.94rem;
+    }
+    th, td {
+      text-align: left;
+      vertical-align: top;
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      color: var(--muted);
+    }
+    th {
+      color: var(--text);
+      font-weight: 700;
+      background: var(--bg);
+    }
+    tr:last-child td {
+      border-bottom: none;
+    }
     a { color: var(--primary); }
     .meta {
       font-size: 0.9rem;
@@ -109,45 +133,73 @@
 <body>
   <div class="container">
     <span class="badge">Data Deletion &amp; Privacy Controls</span>
-    <h1>How to Delete Your ProofBill Data</h1>
-    <p class="meta">App: <strong>ProofBill</strong> (<code>com.proofbill.proofbill</code>) &bull; Effective Date: December 5, 2026 &bull; Support: <a href="mailto:sj.techsupport@gmail.com">sj.techsupport@gmail.com</a></p>
+    <h1>How to Delete Your Trudavo Data</h1>
+    <p class="meta">App: <strong>Trudavo</strong> (<code>com.proofbill.proofbill</code>) &bull; Effective Date: December 22, 2026 &bull; Support: <a href="mailto:sj.techsupport@gmail.com">sj.techsupport@gmail.com</a></p>
 
     <section class="card">
-      <h2>1. Erase All Local Data Inside ProofBill</h2>
+      <h2>1. Erase All Local Data Inside Trudavo</h2>
       <ol>
-        <li>Open <strong>ProofBill</strong> on your device.</li>
+        <li>Open <strong>Trudavo</strong> on your device.</li>
         <li>Go to the <strong>Settings</strong> tab.</li>
         <li>Scroll to the bottom and tap <strong>Delete Account &amp; All Data</strong>.</li>
-        <li>Confirm both prompts to permanently wipe all local jobs, clients, business profile details, logos, signatures, and job photos (and remove any connected Google Drive backup if signed in).</li>
+        <li>Confirm both prompts (<strong>Delete Account &amp; All Data?</strong> followed by <strong>Permanently Delete Everything</strong>) to wipe all local jobs, clients, business profile details, logos, signatures, and job photos (and remove any connected Google Drive backup if signed in).</li>
       </ol>
-      <p>Alternatively, you can uninstall ProofBill from your device's system settings to remove all locally stored app data.</p>
+      <p>Alternatively, you can uninstall Trudavo from your device's system settings to remove all locally stored app data.</p>
     </section>
 
     <section class="card">
       <h2>2. Delete Your Private Google Drive Backup &amp; Revoke Access</h2>
-      <p>If you enabled optional Google Drive backup (Pro), you can remove the backup directly in ProofBill under <strong>Settings &rarr; Google Drive Backup &rarr; Delete Drive Backup</strong>, or manage it directly from Google:</p>
+      <p>If you enabled optional Google Drive backup (Pro), you can remove the <code>proofbill_backup.zip</code> archive directly in Trudavo under <strong>Settings &rarr; Google Drive Backup &rarr; Delete Drive Backup</strong> (or tap <strong>Sign Out</strong> to disconnect), or manage it directly from Google:</p>
       <ol>
-        <li><strong>Delete Hidden App Data in Google Drive:</strong> Open <a href="https://drive.google.com/" target="_blank" rel="noopener noreferrer">Google Drive</a> on desktop &rarr; <strong>Settings (gear icon) &rarr; Manage apps</strong> &rarr; find <strong>ProofBill</strong> &rarr; select <strong>Options &rarr; Delete hidden app data</strong>.</li>
-        <li><strong>Disconnect Google Account Access:</strong> Visit <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Account Third-Party Access</a>, select <strong>ProofBill</strong>, and click <strong>Remove all connections you have with ProofBill</strong>.</li>
+        <li><strong>Delete Hidden App Data in Google Drive:</strong> Open <a href="https://drive.google.com/" target="_blank" rel="noopener noreferrer">Google Drive</a> on desktop &rarr; <strong>Settings (gear icon) &rarr; Manage apps</strong> &rarr; find <strong>Trudavo</strong> &rarr; select <strong>Options &rarr; Delete hidden app data</strong>.</li>
+        <li><strong>Disconnect Google Account Access:</strong> Visit <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Account Third-Party Access</a>, select <strong>Trudavo</strong>, and click <strong>Remove all connections you have with Trudavo</strong>.</li>
       </ol>
     </section>
 
     <section class="card">
-      <h2>3. Cancel an Active ProofBill Pro Subscription</h2>
+      <h2>3. What Data Is Deleted vs. Retained</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Category</th>
+              <th>Status &amp; Details</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Deleted Immediately</strong></td>
+              <td>All local jobs, invoices, quotes, clients, business profile details, logos, signatures, before/after photos, and (when signed in or deleted) the <code>proofbill_backup.zip</code> archive in your private Google Drive <code>appDataFolder</code>.</td>
+            </tr>
+            <tr>
+              <td><strong>Not Stored on Developer Servers</strong></td>
+              <td>Trudavo maintains no developer database of your jobs, clients, or media.</td>
+            </tr>
+            <tr>
+              <td><strong>Retained Externally (Billing &amp; Legal Compliance)</strong></td>
+              <td>Google Play and RevenueCat may retain subscription billing records, receipts, and anonymized entitlement identifiers as required by financial, tax, and Google Play compliance obligations.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>4. Cancel an Active Trudavo Pro Subscription</h2>
       <ol>
         <li>Open the <strong>Google Play Store</strong> app on your Android device.</li>
         <li>Tap your profile icon &rarr; <strong>Payments &amp; subscriptions &rarr; Subscriptions</strong>.</li>
-        <li>Select <strong>ProofBill</strong> and tap <strong>Cancel subscription</strong>.</li>
+        <li>Select <strong>Trudavo</strong> and tap <strong>Cancel subscription</strong>.</li>
       </ol>
     </section>
 
     <section class="card">
-      <h2>4. Need Assistance?</h2>
-      <p>Because ProofBill does not store your jobs, clients, or photos on developer servers, most deletions are completed immediately on your device and in your Google Account. If you need any help, email <a href="mailto:sj.techsupport@gmail.com">sj.techsupport@gmail.com</a>.</p>
+      <h2>5. Need Assistance?</h2>
+      <p>Because Trudavo does not store your jobs, clients, or photos on developer servers, most deletions are completed immediately on your device and in your Google Account. If you need any help with a deletion request, email <a href="mailto:sj.techsupport@gmail.com">sj.techsupport@gmail.com</a>. We typically respond to deletion support inquiries within <strong>7 business days</strong>.</p>
     </section>
 
     <footer>
-      <span>&copy; 2026 ProofBill (<code>com.proofbill.proofbill</code>)</span>
+      <span>&copy; 2026 Trudavo (<code>com.proofbill.proofbill</code>)</span>
       <nav aria-label="Footer navigation">
         <a href="./index.html">Home &amp; Support</a>
         <a href="./privacy-policy.html">Privacy Policy</a>

@@ -1,10 +1,10 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy — ProofBill</title>
-  <meta name="description" content="Privacy Policy for ProofBill (com.proofbill.proofbill), including offline-first local storage, Google Drive appDataFolder Limited Use, and Google Play / RevenueCat disclosures." />
+  <title>Privacy Policy — Trudavo</title>
+  <meta name="description" content="Privacy Policy for Trudavo (com.proofbill.proofbill), including offline-first local storage, Google Drive appDataFolder Limited Use, and Google Play / RevenueCat disclosures." />
   <style>
     :root {
       --bg: #f8fafc;
@@ -118,67 +118,71 @@
 <body>
   <div class="container">
     <span class="badge">Privacy Policy</span>
-    <h1>ProofBill Privacy Policy</h1>
-    <p class="meta">App: <strong>ProofBill</strong> (<code>com.proofbill.proofbill</code>) &bull; Effective Date: December 5, 2026 &bull; Contact: <a href="mailto:sj.techsupport@gmail.com">sj.techsupport@gmail.com</a></p>
+    <h1>Trudavo Privacy Policy</h1>
+    <p class="meta">App: <strong>Trudavo</strong> (<code>com.proofbill.proofbill</code>) &bull; Effective Date: December 22, 2026 &bull; Contact: <a href="mailto:sj.techsupport@gmail.com">sj.techsupport@gmail.com</a></p>
 
     <section class="card">
       <h2>1. Offline-First Local Storage</h2>
-      <p>ProofBill is designed as an offline-first mobile application. All core business records you create—including jobs, line items, client names and contact details, business profile information, business logos, client and business signatures, and before/after job photos—are stored locally on your device using local storage.</p>
-      <p>ProofBill does <strong>not</strong> require account registration to use core features and does <strong>not</strong> upload your jobs, client lists, or job photos to ProofBill developer servers.</p>
+      <p>Trudavo is designed as an offline-first mobile application. All core business records you create—including jobs, line items, client names and contact details, business profile information, business logos, client and business signatures, and before/after job photos—are stored locally on your device using local storage.</p>
+      <p>Trudavo does <strong>not</strong> require account registration to use core features and does <strong>not</strong> upload your jobs, client lists, or job photos to Trudavo developer servers.</p>
     </section>
 
     <section class="card">
       <h2>2. Optional Google Drive Backup &amp; Google API Limited Use Disclosure</h2>
-      <p>ProofBill Pro users may optionally connect their Google Account to back up and restore their app data (including jobs, clients, business profile, logos, signatures, and before/after photos) to their own personal Google Drive.</p>
+      <p>Trudavo Pro users may optionally connect their Google Account to back up and restore their app data (including jobs, clients, business profile, logos, signatures, and before/after photos) to their own personal Google Drive.</p>
       <ul>
-        <li>ProofBill requests only the restricted, app-specific scope <code>https://www.googleapis.com/auth/drive.appdata</code>, which stores a single encrypted-in-transit backup archive inside your private, hidden Google Drive app data folder.</li>
-        <li>ProofBill <strong>cannot</strong> see, read, list, modify, or delete any other files or folders in your Google Drive.</li>
-        <li>You remain in full control of your Google Drive backup and can delete it or revoke ProofBill's access at any time.</li>
+        <li>Trudavo requests only the restricted, app-specific scope <code>https://www.googleapis.com/auth/drive.appdata</code>, which stores a single encrypted-in-transit backup archive (<code>proofbill_backup.zip</code>) inside your private, hidden Google Drive app data folder.</li>
+        <li>When you sign in with Google, Trudavo also displays your basic Google Account profile information (name and email address) locally on your device solely to show which account is connected, and never stores it on developer servers.</li>
+        <li>Trudavo <strong>cannot</strong> see, read, list, modify, or delete any other files or folders in your Google Drive.</li>
+        <li>You remain in full control of your Google Drive backup and can delete it or revoke Trudavo's access at any time.</li>
       </ul>
       <div class="highlight">
-        ProofBill's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>, including the Limited Use requirements.
+        Trudavo's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>, including the Limited Use requirements.
       </div>
     </section>
 
     <section class="card">
       <h2>3. Subscriptions &amp; Billing (Google Play &amp; RevenueCat)</h2>
-      <p>ProofBill Pro subscriptions are processed securely by Google Play Billing and managed via RevenueCat strictly to validate entitlement status and restore purchases across devices.</p>
+      <p>Trudavo Pro subscriptions are processed securely by Google Play Billing and managed via RevenueCat strictly to validate entitlement status and restore purchases across devices.</p>
       <ul>
         <li>RevenueCat and Google Play process purchase history, subscription status, and anonymous app user or device identifiers solely for entitlement verification and purchase restoration.</li>
-        <li>ProofBill never collects, processes, or stores credit card numbers, bank account credentials, or payment card details.</li>
+        <li>Trudavo never collects, processes, or stores credit card numbers, bank account credentials, or payment card details.</li>
       </ul>
     </section>
 
     <section class="card">
-      <h2>4. Device Permissions</h2>
+      <h2>4. Device Permissions &amp; System Pickers</h2>
+      <p>Trudavo requests minimal access and relies on Android system pickers wherever possible so you stay in control:</p>
       <ul>
-        <li><strong>Camera &amp; Photos / Gallery:</strong> Used only when you choose to capture before/after job photos or import a business logo or signature image.</li>
+        <li><strong>Camera &amp; Photos / Gallery:</strong> Used only via the system camera/photo picker when you choose to capture before/after job photos or import a business logo or signature image, and when you choose to save an exported collage image to your gallery.</li>
+        <li><strong>Contact Picker (On-Demand Only):</strong> When you tap <em>Import from Contacts</em> inside the client form, Trudavo opens the Android system contact picker (without requesting broad <code>READ_CONTACTS</code> permission) and reads only the single contact name and phone number you select to pre-fill the client form locally on your device.</li>
+        <li><strong>Phone Dialer &amp; External Links:</strong> Used only when you tap to call a client (<code>tel:</code>) or open WhatsApp reminders, terms, privacy, or support links (<code>https:</code>).</li>
         <li><strong>Internet Access:</strong> Used only for optional Pro subscription checkout/restoration via Google Play and RevenueCat, optional Google Drive backup/restore, and opening external links you tap.</li>
       </ul>
     </section>
 
     <section class="card">
       <h2>5. No Third-Party Ads &amp; No Data Sale</h2>
-      <p>ProofBill displays <strong>no third-party advertisements</strong>, does not use the Android Advertising ID for ad targeting, and never sells, rents, or shares your personal or client data with advertisers or data brokers.</p>
+      <p>Trudavo displays <strong>no third-party advertisements</strong>, does not use the Android Advertising ID for ad targeting, and never sells, rents, or shares your personal or client data with advertisers or data brokers.</p>
     </section>
 
     <section class="card">
       <h2>6. Children's Privacy</h2>
-      <p>ProofBill is intended for adult business and trade professionals (18+) and is not directed at children under the age of 13 (or 16 where applicable by local law). We do not knowingly collect personal information from children.</p>
+      <p>Trudavo is intended for adult business and trade professionals (18+) and is not directed at children under the age of 13 (or 16 where applicable by local law). We do not knowingly collect personal information from children.</p>
     </section>
 
     <section class="card">
       <h2>7. Data Retention, Deletion &amp; User Rights</h2>
       <p>Because your primary data lives on your device and optionally in your personal Google Drive app data folder, you can delete your data at any time:</p>
       <ul>
-        <li>Use ProofBill's in-app <strong>Delete Account &amp; All Data</strong> option under Settings (or uninstall the app) to erase all local records and media files.</li>
+        <li>Use Trudavo's in-app <strong>Delete Account &amp; All Data</strong> option under Settings (or uninstall the app) to erase all local records and media files.</li>
         <li>Delete your hidden Drive backup or revoke Google OAuth access following our <a href="./delete-data.html">Data Deletion &amp; Privacy Controls Guide</a>.</li>
       </ul>
-      <p>For privacy questions or assistance, contact <a href="mailto:sj.techsupport@gmail.com">sj.techsupport@gmail.com</a>.</p>
+      <p>You can withdraw consent at any time by disconnecting Google Drive or erasing your local data inside Settings. For privacy questions or assistance, contact <a href="mailto:sj.techsupport@gmail.com">sj.techsupport@gmail.com</a>.</p>
     </section>
 
     <footer>
-      <span>&copy; 2026 ProofBill (<code>com.proofbill.proofbill</code>)</span>
+      <span>&copy; 2026 Trudavo (<code>com.proofbill.proofbill</code>)</span>
       <nav aria-label="Footer navigation">
         <a href="./index.html">Home &amp; Support</a>
         <a href="./privacy-policy.html">Privacy Policy</a>
