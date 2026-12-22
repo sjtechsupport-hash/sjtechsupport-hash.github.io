@@ -83,6 +83,7 @@
     }
     table {
       width: 100%;
+      table-layout: fixed;
       border-collapse: collapse;
       font-size: 0.94rem;
     }
@@ -93,6 +94,8 @@
       border-bottom: 1px solid var(--border);
       color: var(--muted);
     }
+    th:first-child, td:first-child { width: 34%; }
+    th:last-child, td:last-child { width: 66%; }
     th {
       color: var(--text);
       font-weight: 700;
@@ -101,7 +104,33 @@
     tr:last-child td {
       border-bottom: none;
     }
+    @media (max-width: 600px) {
+      table, thead, tbody, tr, th, td {
+        display: block;
+        width: 100%;
+      }
+      thead {
+        display: none;
+      }
+      tr {
+        border-bottom: 1px solid var(--border);
+        padding: 10px 0;
+      }
+      tr:last-child {
+        border-bottom: none;
+      }
+      td, th:first-child, td:first-child, th:last-child, td:last-child {
+        width: 100%;
+        border-bottom: none;
+        padding: 4px 0;
+      }
+    }
     a { color: var(--primary); }
+    code, a, li, p, td {
+      overflow-wrap: anywhere;
+      word-break: break-word;
+      white-space: normal;
+    }
     .meta {
       font-size: 0.9rem;
       color: var(--muted);
@@ -149,7 +178,7 @@
 
     <section class="card">
       <h2>2. Delete Your Private Google Drive Backup &amp; Revoke Access</h2>
-      <p>If you enabled optional Google Drive backup (Pro), you can remove the <code>proofbill_backup.zip</code> archive directly in Trudavo under <strong>Settings &rarr; Google Drive Backup &rarr; Delete Drive Backup</strong> (or tap <strong>Sign Out</strong> to disconnect), or manage it directly from Google:</p>
+      <p>If you enabled optional Google Drive backup (Pro), you can remove your private backup archive directly in Trudavo under <strong>Settings &rarr; Google Drive Backup &rarr; Delete Drive Backup</strong> (or tap <strong>Sign Out</strong> to disconnect), or manage it directly from Google:</p>
       <ol>
         <li><strong>Delete Hidden App Data in Google Drive:</strong> Open <a href="https://drive.google.com/" target="_blank" rel="noopener noreferrer">Google Drive</a> on desktop &rarr; <strong>Settings (gear icon) &rarr; Manage apps</strong> &rarr; find <strong>Trudavo</strong> &rarr; select <strong>Options &rarr; Delete hidden app data</strong>.</li>
         <li><strong>Disconnect Google Account Access:</strong> Visit <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Account Third-Party Access</a>, select <strong>Trudavo</strong>, and click <strong>Remove all connections you have with Trudavo</strong>.</li>
@@ -169,7 +198,7 @@
           <tbody>
             <tr>
               <td><strong>Deleted Immediately</strong></td>
-              <td>All local jobs, invoices, quotes, clients, business profile details, logos, signatures, before/after photos, and (when signed in or deleted) the <code>proofbill_backup.zip</code> archive in your private Google Drive <code>appDataFolder</code>.</td>
+              <td>All local jobs, invoices, quotes, clients, business profile details, logos, signatures, before/after photos, and (when signed in or deleted) your private backup archive in your Google Drive <code>appDataFolder</code>.</td>
             </tr>
             <tr>
               <td><strong>Not Stored on Developer Servers</strong></td>

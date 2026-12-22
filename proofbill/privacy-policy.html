@@ -87,6 +87,11 @@
       margin: 10px 0 0;
     }
     a { color: var(--primary); }
+    code, a, li, p, td {
+      overflow-wrap: anywhere;
+      word-break: break-word;
+      white-space: normal;
+    }
     .meta {
       font-size: 0.9rem;
       color: var(--muted);
@@ -131,7 +136,7 @@
       <h2>2. Optional Google Drive Backup &amp; Google API Limited Use Disclosure</h2>
       <p>Trudavo Pro users may optionally connect their Google Account to back up and restore their app data (including jobs, clients, business profile, logos, signatures, and before/after photos) to their own personal Google Drive.</p>
       <ul>
-        <li>Trudavo requests only the restricted, app-specific scope <code>https://www.googleapis.com/auth/drive.appdata</code>, which stores a single encrypted-in-transit backup archive (<code>proofbill_backup.zip</code>) inside your private, hidden Google Drive app data folder.</li>
+        <li>Trudavo requests only the restricted, app-specific scope <code>https://www.googleapis.com/auth/drive.appdata</code>, which stores your encrypted-in-transit backup archive inside your private, hidden Google Drive app data folder.</li>
         <li>When you sign in with Google, Trudavo also displays your basic Google Account profile information (name and email address) locally on your device solely to show which account is connected, and never stores it on developer servers.</li>
         <li>Trudavo <strong>cannot</strong> see, read, list, modify, or delete any other files or folders in your Google Drive.</li>
         <li>You remain in full control of your Google Drive backup and can delete it or revoke Trudavo's access at any time.</li>
